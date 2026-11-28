@@ -15,8 +15,8 @@
             "id": 83050680,
             "language": "TypeScript",
             "license": "EPL-2.0",
-            "last_commit": "2026-11-27T19:01:44Z",
-            "open_issues": 1527,
+            "last_commit": "2026-11-27T22:43:17Z",
+            "open_issues": 1532,
             "owner": "eclipse-theia",
             "repo": "theia",
             "stars": 21796,
@@ -54,10 +54,10 @@
             "language": "TypeScript",
             "license": "AGPL-3.0",
             "last_commit": "2026-11-23T05:05:10Z",
-            "open_issues": 449,
+            "open_issues": 448,
             "owner": "gitpod-io",
             "repo": "gitpod",
-            "stars": 13800,
+            "stars": 13798,
             "topics": [
               "cde",
               "cloud",
@@ -98,7 +98,7 @@
             "open_issues": 616,
             "owner": "codesandbox",
             "repo": "codesandbox-client",
-            "stars": 13661,
+            "stars": 13662,
             "topics": [
               "angular",
               "codesandbox",
@@ -145,10 +145,10 @@
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
             "last_commit": "2026-11-20T04:56:34Z",
-            "open_issues": 980,
+            "open_issues": 986,
             "owner": "googlecolab",
             "repo": "colabtools",
-            "stars": 2604,
+            "stars": 2605,
             "topics": []
           },
           "first_seen": "2026-08-28T21:26:40.771Z"
@@ -579,11 +579,11 @@
                 "id": 328283993,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T16:45:59Z",
-                "open_issues": 22,
+                "last_commit": "2026-11-28T17:46:47Z",
+                "open_issues": 23,
                 "owner": "live-codes",
                 "repo": "livecodes",
-                "stars": 1533,
+                "stars": 1534,
                 "topics": [
                   "code",
                   "editor",
@@ -657,7 +657,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T19:59:30.707Z",
+    "last_updated": "2026-11-28T18:58:28.292Z",
     "original_repository_info": {
       "archived": false,
       "description": "🌩️ A list of awesome online development environments",
@@ -669,7 +669,7 @@
       "open_issues": 17,
       "owner": "styfle",
       "repo": "awesome-online-ide",
-      "stars": 3544,
+      "stars": 3546,
       "topics": [
         "awesome",
         "awesome-list",
