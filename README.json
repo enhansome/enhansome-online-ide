@@ -19,7 +19,7 @@
             "open_issues": 1532,
             "owner": "eclipse-theia",
             "repo": "theia",
-            "stars": 21796,
+            "stars": 21799,
             "topics": [
               "agent-skills",
               "agentic-ai",
@@ -54,7 +54,7 @@
             "language": "TypeScript",
             "license": "AGPL-3.0",
             "last_commit": "2026-11-23T05:05:10Z",
-            "open_issues": 448,
+            "open_issues": 449,
             "owner": "gitpod-io",
             "repo": "gitpod",
             "stars": 13798,
@@ -98,7 +98,7 @@
             "open_issues": 616,
             "owner": "codesandbox",
             "repo": "codesandbox-client",
-            "stars": 13662,
+            "stars": 13665,
             "topics": [
               "angular",
               "codesandbox",
@@ -145,10 +145,10 @@
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
             "last_commit": "2026-11-20T04:56:34Z",
-            "open_issues": 986,
+            "open_issues": 990,
             "owner": "googlecolab",
             "repo": "colabtools",
-            "stars": 2605,
+            "stars": 2608,
             "topics": []
           },
           "first_seen": "2026-08-28T21:26:40.771Z"
@@ -169,7 +169,7 @@
             "open_issues": 179,
             "owner": "c9",
             "repo": "core",
-            "stars": 2530,
+            "stars": 2529,
             "topics": []
           },
           "first_seen": "2026-08-28T21:26:40.771Z"
@@ -274,7 +274,7 @@
             "open_issues": 16,
             "owner": "newsnowlabs",
             "repo": "dockside",
-            "stars": 323,
+            "stars": 324,
             "topics": [
               "cloud-ide",
               "code-editor",
@@ -579,8 +579,8 @@
                 "id": 328283993,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T17:46:47Z",
-                "open_issues": 23,
+                "last_commit": "2026-11-29T00:15:52Z",
+                "open_issues": 21,
                 "owner": "live-codes",
                 "repo": "livecodes",
                 "stars": 1534,
@@ -657,7 +657,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T18:58:28.292Z",
+    "last_updated": "2026-11-29T19:19:27.248Z",
     "original_repository_info": {
       "archived": false,
       "description": "🌩️ A list of awesome online development environments",
