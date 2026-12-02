@@ -15,11 +15,11 @@
             "id": 83050680,
             "language": "TypeScript",
             "license": "EPL-2.0",
-            "last_commit": "2026-11-30T15:44:09Z",
-            "open_issues": 1526,
+            "last_commit": "2026-12-02T00:37:50Z",
+            "open_issues": 1527,
             "owner": "eclipse-theia",
             "repo": "theia",
-            "stars": 21798,
+            "stars": 21800,
             "topics": [
               "agent-skills",
               "agentic-ai",
@@ -53,8 +53,8 @@
             "id": 130879558,
             "language": "TypeScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-30T05:05:45Z",
-            "open_issues": 449,
+            "last_commit": "2026-12-02T02:11:04Z",
+            "open_issues": 448,
             "owner": "gitpod-io",
             "repo": "gitpod",
             "stars": 13799,
@@ -98,7 +98,7 @@
             "open_issues": 616,
             "owner": "codesandbox",
             "repo": "codesandbox-client",
-            "stars": 13666,
+            "stars": 13668,
             "topics": [
               "angular",
               "codesandbox",
@@ -145,10 +145,10 @@
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
             "last_commit": "2026-11-20T04:56:34Z",
-            "open_issues": 1000,
+            "open_issues": 1017,
             "owner": "googlecolab",
             "repo": "colabtools",
-            "stars": 2609,
+            "stars": 2611,
             "topics": []
           },
           "first_seen": "2026-08-28T21:26:40.771Z"
@@ -562,7 +562,7 @@
                 "open_issues": 101,
                 "owner": "jsbin",
                 "repo": "jsbin",
-                "stars": 4422,
+                "stars": 4423,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:26:40.771Z"
@@ -657,7 +657,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T00:07:11.766Z",
+    "last_updated": "2026-12-02T09:04:22.345Z",
     "original_repository_info": {
       "archived": false,
       "description": "🌩️ A list of awesome online development environments",
