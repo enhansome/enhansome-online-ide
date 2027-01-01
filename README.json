@@ -15,11 +15,11 @@
             "id": 83050680,
             "language": "TypeScript",
             "license": "EPL-2.0",
-            "last_commit": "2026-12-02T00:37:50Z",
-            "open_issues": 1527,
+            "last_commit": "2027-01-01T00:24:36Z",
+            "open_issues": 1565,
             "owner": "eclipse-theia",
             "repo": "theia",
-            "stars": 21800,
+            "stars": 21867,
             "topics": [
               "agent-skills",
               "agentic-ai",
@@ -53,11 +53,11 @@
             "id": 130879558,
             "language": "TypeScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-02T02:11:04Z",
-            "open_issues": 448,
+            "last_commit": "2026-12-28T05:05:12Z",
+            "open_issues": 450,
             "owner": "gitpod-io",
             "repo": "gitpod",
-            "stars": 13799,
+            "stars": 13810,
             "topics": [
               "cde",
               "cloud",
@@ -98,7 +98,7 @@
             "open_issues": 616,
             "owner": "codesandbox",
             "repo": "codesandbox-client",
-            "stars": 13668,
+            "stars": 13664,
             "topics": [
               "angular",
               "codesandbox",
@@ -127,7 +127,7 @@
             "open_issues": 127,
             "owner": "wasdk",
             "repo": "WebAssemblyStudio",
-            "stars": 2932,
+            "stars": 2931,
             "topics": []
           },
           "first_seen": "2026-08-28T21:26:40.771Z"
@@ -144,11 +144,11 @@
             "id": 110724756,
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-20T04:56:34Z",
-            "open_issues": 1017,
+            "last_commit": "2026-12-18T04:18:24Z",
+            "open_issues": 1214,
             "owner": "googlecolab",
             "repo": "colabtools",
-            "stars": 2611,
+            "stars": 2645,
             "topics": []
           },
           "first_seen": "2026-08-28T21:26:40.771Z"
@@ -166,10 +166,10 @@
             "language": "JavaScript",
             "license": "NOASSERTION",
             "last_commit": "2021-01-15T08:21:50Z",
-            "open_issues": 179,
+            "open_issues": 178,
             "owner": "c9",
             "repo": "core",
-            "stars": 2529,
+            "stars": 2528,
             "topics": []
           },
           "first_seen": "2026-08-28T21:26:40.771Z"
@@ -190,7 +190,7 @@
             "open_issues": 22,
             "owner": "remix-project-org",
             "repo": "remix",
-            "stars": 1166,
+            "stars": 1164,
             "topics": [
               "blockchain",
               "ethereum",
@@ -270,11 +270,11 @@
             "id": 405648384,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-01T20:24:51Z",
-            "open_issues": 16,
+            "last_commit": "2026-12-11T18:13:32Z",
+            "open_issues": 17,
             "owner": "newsnowlabs",
             "repo": "dockside",
-            "stars": 324,
+            "stars": 325,
             "topics": [
               "cloud-ide",
               "code-editor",
@@ -304,7 +304,7 @@
             "open_issues": 0,
             "owner": "88250",
             "repo": "wide",
-            "stars": 120,
+            "stars": 119,
             "topics": [
               "golang",
               "ide",
@@ -329,7 +329,7 @@
             "open_issues": 121,
             "owner": "SuperblocksHQ",
             "repo": "superblocks-lab",
-            "stars": 101,
+            "stars": 100,
             "topics": [
               "blockchain",
               "editor",
@@ -405,10 +405,10 @@
             "language": "JavaScript",
             "license": "Apache-2.0",
             "last_commit": "2026-11-25T15:59:41Z",
-            "open_issues": 66,
+            "open_issues": 70,
             "owner": "JetBrains",
             "repo": "kotlin-playground",
-            "stars": 494,
+            "stars": 493,
             "topics": [
               "kotlin",
               "kotlin-playground",
@@ -429,11 +429,11 @@
             "id": 74487588,
             "language": "Scala",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-26T16:12:42Z",
-            "open_issues": 122,
+            "last_commit": "2027-01-01T17:50:40Z",
+            "open_issues": 83,
             "owner": "scalacenter",
             "repo": "scastie",
-            "stars": 440,
+            "stars": 441,
             "topics": [
               "online-repl",
               "sbt"
@@ -457,7 +457,7 @@
             "open_issues": 11,
             "owner": "zzzprojects",
             "repo": "sqlfiddle3",
-            "stars": 339,
+            "stars": 341,
             "topics": [
               "database",
               "database-services",
@@ -562,7 +562,7 @@
                 "open_issues": 101,
                 "owner": "jsbin",
                 "repo": "jsbin",
-                "stars": 4423,
+                "stars": 4418,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:26:40.771Z"
@@ -580,10 +580,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-29T00:15:52Z",
-                "open_issues": 21,
+                "open_issues": 23,
                 "owner": "live-codes",
                 "repo": "livecodes",
-                "stars": 1534,
+                "stars": 1546,
                 "topics": [
                   "code",
                   "editor",
@@ -633,7 +633,7 @@
                 "id": 39417599,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-30T22:52:12Z",
+                "last_commit": "2026-12-19T00:20:05Z",
                 "open_issues": 164,
                 "owner": "popcodeorg",
                 "repo": "popcode",
@@ -657,7 +657,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T09:04:22.345Z",
+    "last_updated": "2027-01-01T18:53:19.604Z",
     "original_repository_info": {
       "archived": false,
       "description": "🌩️ A list of awesome online development environments",
@@ -666,10 +666,10 @@
       "language": null,
       "license": "NOASSERTION",
       "last_commit": "2024-12-03T22:54:05Z",
-      "open_issues": 17,
+      "open_issues": 18,
       "owner": "styfle",
       "repo": "awesome-online-ide",
-      "stars": 3546,
+      "stars": 3548,
       "topics": [
         "awesome",
         "awesome-list",
